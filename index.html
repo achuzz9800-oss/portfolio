@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Full Stack Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#" class="logo">Portfolio<span>.</span></a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#project" class="nav-link">Project</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#stats" class="nav-link">Stats</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <a href="cv/resume.pdf" class="btn btn-sm btn-primary" download>
+            <i class="fas fa-download"></i> CV
+          </a>
+          <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+        <span class="hero-badge">Available for Work</span>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-title">John Doe</h1>
+        <p class="hero-subtitle">Full Stack Developer</p>
+        <p class="hero-description">I build responsive and user-friendly web applications that deliver exceptional user experiences.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <a href="cv/resume.pdf" class="btn btn-outline" download>
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+        <div class="hero-social">
+          <a href="#" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
+        <div class="hero-img-card">
+          <div class="hero-img-photo">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="floating-icons">
+            <span class="floating-icon icon-html">HTML</span>
+            <span class="floating-icon icon-css">CSS</span>
+            <span class="floating-icon icon-js">JS</span>
+            <span class="floating-icon icon-php">PHP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-subtitle">Get to know more about me</p>
+      </div>
+      <div class="about-container">
+        <div class="about-image" data-aos="fade-right" data-aos-duration="1000">
+          <div class="about-img-wrapper">
+            <div class="about-img-placeholder">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left" data-aos-duration="1000">
+          <p class="about-text">
+            I'm a passionate Full Stack Developer with experience in building modern web applications. I enjoy creating clean, efficient, and user-friendly solutions that solve real-world problems.
+          </p>
+          <div class="about-info">
+            <div class="about-info-item">
+              <span class="info-label">Name:</span>
+              <span class="info-value">Your Name</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">Email:</span>
+              <span class="info-value">email@example.com</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">Phone:</span>
+              <span class="info-value">+977-98XXXXXXXX</span>
+            </div>
+            <div class="about-info-item">
+              <span class="info-label">Location:</span>
+              <span class="info-value">Kathmandu, Nepal</span>
+            </div>
+          </div>
+          <a href="cv/resume.pdf" class="btn btn-primary" download>
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">My <span>Skills</span></h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+      </div>
+      <div class="skills-container">
+        <div class="skills-category" data-aos="fade-up">
+          <h3 class="skills-category-title"><i class="fas fa-code"></i> Frontend</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>CSS</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="skills-category-title"><i class="fas fa-server"></i> Backend</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>PHP</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="skills-category-title"><i class="fas fa-database"></i> Database</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MySQL</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="skills-category-title"><i class="fas fa-terminal"></i> Programming</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>C</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>C++</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Java</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python</span>
+                <span>70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category" data-aos="fade-up" data-aos-delay="400">
+          <h3 class="skills-category-title"><i class="fas fa-tools"></i> Tools</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>GitHub</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">My <span>Services</span></h2>
+        <p class="section-subtitle">What I can do for you</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos="flip-up" data-aos-duration="800">
+          <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3 class="service-title">Frontend Development</h3>
+          <p class="service-desc">Responsive websites, landing pages, portfolios, admin dashboards with modern UI/UX.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Responsive Website</li>
+            <li><i class="fas fa-check"></i> Landing Page</li>
+            <li><i class="fas fa-check"></i> Portfolio</li>
+            <li><i class="fas fa-check"></i> Admin Dashboard</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="flip-up" data-aos-duration="800" data-aos-delay="100">
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <h3 class="service-title">Backend Development</h3>
+          <p class="service-desc">PHP backend with authentication, CRUD operations, and RESTful API development.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> PHP</li>
+            <li><i class="fas fa-check"></i> Authentication</li>
+            <li><i class="fas fa-check"></i> CRUD</li>
+            <li><i class="fas fa-check"></i> API</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="flip-up" data-aos-duration="800" data-aos-delay="200">
+          <div class="service-icon"><i class="fas fa-database"></i></div>
+          <h3 class="service-title">Database Design</h3>
+          <p class="service-desc">MySQL database design, optimization, and ER diagram creation for scalable applications.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> MySQL</li>
+            <li><i class="fas fa-check"></i> Database Optimization</li>
+            <li><i class="fas fa-check"></i> ER Diagram</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="flip-up" data-aos-duration="800" data-aos-delay="300">
+          <div class="service-icon"><i class="fas fa-wrench"></i></div>
+          <h3 class="service-title">Website Maintenance</h3>
+          <p class="service-desc">Bug fixes, performance optimization, and security updates for existing websites.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Bug Fix</li>
+            <li><i class="fas fa-check"></i> Performance</li>
+            <li><i class="fas fa-check"></i> Security</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="flip-up" data-aos-duration="800" data-aos-delay="400">
+          <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3 class="service-title">UI/UX Implementation</h3>
+          <p class="service-desc">Modern, responsive UI design with smooth animations and interactive elements.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Responsive UI</li>
+            <li><i class="fas fa-check"></i> Modern Design</li>
+            <li><i class="fas fa-check"></i> Animations</li>
+          </ul>
+        </div>
+        <div class="service-card" data-aos="flip-up" data-aos-duration="800" data-aos-delay="500">
+          <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3 class="service-title">Responsive Web Design</h3>
+          <p class="service-desc">Websites optimized for desktop, tablet, and mobile devices with seamless experience.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Desktop</li>
+            <li><i class="fas fa-check"></i> Tablet</li>
+            <li><i class="fas fa-check"></i> Mobile</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Project Section -->
+  <section class="project section" id="project">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Featured <span>Project</span></h2>
+        <p class="section-subtitle">Some of my recent work</p>
+      </div>
+      <div class="project-card" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="project-image">
+          <div class="project-img-placeholder">
+            <i class="fas fa-laptop-code"></i>
+            <span>Portfolio Website</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">A modern, responsive personal portfolio website built with HTML, CSS, and JavaScript. Features include dark/light theme, smooth animations, skill bars, project showcase, contact form, and more. Fully responsive across all devices.</p>
+          <div class="project-tech">
+            <span class="tech-badge">HTML</span>
+            <span class="tech-badge">CSS</span>
+            <span class="tech-badge">JavaScript</span>
+          </div>
+          <div class="project-buttons">
+            <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            <a href="#" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">My <span>Education</span></h2>
+        <p class="section-subtitle">Academic background</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-status running">Running</span>
+            <h3>Diploma in Computer Engineering</h3>
+            <p class="timeline-institution">College Name</p>
+            <p class="timeline-year">2023 - Present</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>+2 Science (Computer)</h3>
+            <p class="timeline-institution">College Name</p>
+            <p class="timeline-year">2021 - 2023</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>SEE</h3>
+            <p class="timeline-institution">School Name</p>
+            <p class="timeline-year">2021</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Stats Section -->
+  <section class="github section" id="github">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">GitHub <span>Stats</span></h2>
+        <p class="section-subtitle">My GitHub activity</p>
+      </div>
+      <div class="github-cards" data-aos="fade-up">
+        <div class="stat-card">
+          <i class="fab fa-github"></i>
+          <h3 class="stat-number" data-target="15">0</h3>
+          <p>Repositories</p>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-code-branch"></i>
+          <h3 class="stat-number" data-target="500">0</h3>
+          <p>Commits</p>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-users"></i>
+          <h3 class="stat-number" data-target="10">0</h3>
+          <p>Followers</p>
+        </div>
+        <div class="stat-card">
+          <i class="fas fa-star"></i>
+          <h3 class="stat-number" data-target="25">0</h3>
+          <p>Stars</p>
+        </div>
+      </div>
+      <div class="github-calendar" data-aos="fade-up">
+        <img src="https://ghchart.rshah.org/yourusername" alt="GitHub Contribution Calendar" style="width:100%; border-radius:12px;">
+      </div>
+      <div class="github-profile-btn" data-aos="fade-up">
+        <a href="https://github.com/yourusername" class="btn btn-primary" target="_blank">
+          <i class="fab fa-github"></i> View GitHub Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Statistics Section -->
+  <section class="stats section" id="stats">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Project <span>Statistics</span></h2>
+        <p class="section-subtitle">Numbers that speak</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card large" data-aos="zoom-in">
+          <i class="fas fa-folder-open"></i>
+          <h3 class="stat-number" data-target="20">0</h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat-card large" data-aos="zoom-in" data-aos-delay="100">
+          <i class="fas fa-clock"></i>
+          <h3 class="stat-number" data-target="1000">0+</h3>
+          <p>Coding Hours</p>
+        </div>
+        <div class="stat-card large" data-aos="zoom-in" data-aos-delay="200">
+          <i class="fas fa-layer-group"></i>
+          <h3 class="stat-number" data-target="15">0</h3>
+          <p>Technologies Used</p>
+        </div>
+        <div class="stat-card large" data-aos="zoom-in" data-aos-delay="300">
+          <i class="fab fa-github"></i>
+          <h3 class="stat-number" data-target="15">0</h3>
+          <p>GitHub Repositories</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="techstack section" id="techstack">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Tech <span>Stack</span></h2>
+        <p class="section-subtitle">Technologies I use</p>
+      </div>
+      <div class="techstack-grid">
+        <div class="tech-category" data-aos="fade-up">
+          <h3><i class="fas fa-code"></i> Frontend</h3>
+          <div class="tech-items">
+            <span class="tech-item"><i class="fab fa-html5" style="color:#E44D26;"></i> HTML</span>
+            <span class="tech-item"><i class="fab fa-css3-alt" style="color:#1572B6;"></i> CSS</span>
+            <span class="tech-item"><i class="fab fa-js" style="color:#F7DF1E;"></i> JavaScript</span>
+          </div>
+        </div>
+        <div class="tech-category" data-aos="fade-up" data-aos-delay="100">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="tech-items">
+            <span class="tech-item"><i class="fab fa-php" style="color:#777BB4;"></i> PHP</span>
+          </div>
+        </div>
+        <div class="tech-category" data-aos="fade-up" data-aos-delay="200">
+          <h3><i class="fas fa-database"></i> Database</h3>
+          <div class="tech-items">
+            <span class="tech-item"><i class="fas fa-database" style="color:#4479A1;"></i> MySQL</span>
+          </div>
+        </div>
+        <div class="tech-category" data-aos="fade-up" data-aos-delay="300">
+          <h3><i class="fas fa-terminal"></i> Programming</h3>
+          <div class="tech-items">
+            <span class="tech-item"><i class="fas fa-code" style="color:#555555;"></i> C</span>
+            <span class="tech-item"><i class="fas fa-code" style="color:#00599C;"></i> C++</span>
+            <span class="tech-item"><i class="fab fa-java" style="color:#007396;"></i> Java</span>
+            <span class="tech-item"><i class="fab fa-python" style="color:#3776AB;"></i> Python</span>
+          </div>
+        </div>
+        <div class="tech-category" data-aos="fade-up" data-aos-delay="400">
+          <h3><i class="fas fa-tools"></i> Tools</h3>
+          <div class="tech-items">
+            <span class="tech-item"><i class="fab fa-git-alt" style="color:#F05032;"></i> Git</span>
+            <span class="tech-item"><i class="fab fa-github" style="color:#fff;"></i> GitHub</span>
+            <span class="tech-item"><i class="fas fa-code" style="color:#007ACC;"></i> VS Code</span>
+            <span class="tech-item"><i class="fas fa-server" style="color:#F37623;"></i> XAMPP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Currently Learning Section -->
+  <section class="learning section" id="learning">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Currently <span>Learning</span></h2>
+        <p class="section-subtitle">What I'm working on</p>
+      </div>
+      <div class="learning-grid">
+        <div class="learning-item" data-aos="fade-up">
+          <div class="learning-info">
+            <span><i class="fab fa-react"></i> React</span>
+            <span>60%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-progress" data-progress="60"></div></div>
+        </div>
+        <div class="learning-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="learning-info">
+            <span><i class="fab fa-laravel"></i> Laravel</span>
+            <span>40%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-progress" data-progress="40"></div></div>
+        </div>
+        <div class="learning-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="learning-info">
+            <span><i class="fab fa-node-js"></i> Node.js</span>
+            <span>45%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-progress" data-progress="45"></div></div>
+        </div>
+        <div class="learning-item" data-aos="fade-up" data-aos-delay="300">
+          <div class="learning-info">
+            <span><i class="fas fa-plug"></i> REST API</span>
+            <span>50%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-progress" data-progress="50"></div></div>
+        </div>
+        <div class="learning-item" data-aos="fade-up" data-aos-delay="400">
+          <div class="learning-info">
+            <span><i class="fas fa-sitemap"></i> Data Structures</span>
+            <span>70%</span>
+          </div>
+          <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Goals Section -->
+  <section class="goals section" id="goals">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Career <span>Goals</span></h2>
+        <p class="section-subtitle">My professional aspirations</p>
+      </div>
+      <div class="goals-grid">
+        <div class="goal-item" data-aos="fade-up">
+          <i class="fas fa-check-circle"></i>
+          <span>Become Full Stack Developer</span>
+        </div>
+        <div class="goal-item" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-check-circle"></i>
+          <span>Build Real Projects</span>
+        </div>
+        <div class="goal-item" data-aos="fade-up" data-aos-delay="200">
+          <i class="fas fa-check-circle"></i>
+          <span>Product Based Company</span>
+        </div>
+        <div class="goal-item" data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-check-circle"></i>
+          <span>Open Source Contribution</span>
+        </div>
+        <div class="goal-item" data-aos="fade-up" data-aos-delay="400">
+          <i class="fas fa-check-circle"></i>
+          <span>Software Engineer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <p class="section-subtitle">Feel free to contact me</p>
+      </div>
+      <div class="contact-container">
+        <div class="contact-form-wrapper" data-aos="fade-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-control" placeholder="Subject" required>
+            </div>
+            <div class="form-group">
+              <textarea class="form-control" rows="6" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+        <div class="contact-info" data-aos="fade-left">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>email@example.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+977-98XXXXXXXX</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <p>Kathmandu, Nepal</p>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#" class="logo">Portfolio<span>.</span></a>
+        <p>&copy; 2026 Portfolio. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

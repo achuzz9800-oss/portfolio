@@ -1,0 +1,457 @@
+/* Responsive Design */
+
+/* Large Desktop (1200px and up) */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-img-wrapper {
+    width: 320px;
+    height: 320px;
+  }
+}
+
+/* Desktop / Laptop (992px to 1199px) */
+@media (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-content {
+    order: 2;
+  }
+
+  .hero-image {
+    order: 1;
+  }
+
+  .hero-description {
+    margin: 0 auto 30px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-social {
+    justify-content: center;
+  }
+
+  .hero-img-wrapper {
+    width: 280px;
+    height: 280px;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about-image {
+    display: flex;
+    justify-content: center;
+  }
+
+  .about-info {
+    justify-content: center;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    padding-left: 50px;
+    padding-right: 0;
+  }
+
+  .timeline-dot {
+    left: 20px;
+  }
+
+  .github-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    flex-direction: column;
+    padding: 80px 30px 30px;
+    gap: 20px;
+    transition: 0.4s ease;
+    border-left: 1px solid var(--glass-border);
+    z-index: 999;
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-actions .btn-sm {
+    display: none;
+  }
+}
+
+/* Tablet (768px to 991px) */
+@media (max-width: 768px) {
+  .container {
+    max-width: 540px;
+  }
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.4rem;
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .hero-img-card {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-img-photo {
+    width: 190px;
+    height: 190px;
+  }
+
+  .hero-img-photo i {
+    font-size: 4rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-info {
+    grid-template-columns: 1fr;
+  }
+
+  .about-img-wrapper {
+    width: 260px;
+    height: 260px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .github-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-card.large {
+    padding: 25px 15px;
+  }
+
+  .stat-number {
+    font-size: 1.6rem;
+  }
+
+  .techstack-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 25px;
+  }
+
+  .contact-form-wrapper {
+    padding: 25px;
+  }
+
+  .learning-grid {
+    gap: 18px;
+  }
+}
+
+/* Mobile (576px and below) */
+@media (max-width: 576px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .section-header {
+    margin-bottom: 35px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-description {
+    font-size: 0.9rem;
+  }
+
+  .hero-img-wrapper {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-img-placeholder i {
+    font-size: 3rem;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .github-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .github .stat-card,
+  .stat-card.large {
+    padding: 18px 12px;
+  }
+
+  .github .stat-card i,
+  .stat-card.large i {
+    font-size: 1.5rem;
+  }
+
+  .stat-number {
+    font-size: 1.3rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .techstack-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .tech-category {
+    padding: 18px;
+  }
+
+  .tech-items {
+    gap: 6px;
+  }
+
+  .tech-item {
+    font-size: 0.75rem;
+    padding: 4px 10px;
+  }
+
+  .project-buttons {
+    flex-direction: column;
+  }
+
+  .project-buttons .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    padding-left: 35px;
+  }
+
+  .timeline-content {
+    padding: 18px;
+  }
+
+  .timeline-content h3 {
+    font-size: 1rem;
+  }
+
+  .service-card {
+    padding: 22px;
+  }
+
+  .skills-category {
+    padding: 22px;
+  }
+
+  .contact-form-wrapper {
+    padding: 20px;
+  }
+
+  .form-control {
+    padding: 12px 14px;
+  }
+
+  .logo {
+    font-size: 1.4rem;
+  }
+
+  .nav-menu {
+    width: 260px;
+    padding: 70px 20px 20px;
+  }
+
+  .goal-item {
+    padding: 14px 18px;
+    font-size: 0.9rem;
+  }
+
+  .goal-item i {
+    font-size: 1.1rem;
+  }
+
+  .about-img-wrapper {
+    width: 220px;
+    height: 220px;
+  }
+
+  .about-img-placeholder {
+    font-size: 3.5rem;
+  }
+
+  .floating-icon {
+    font-size: 1.3rem;
+  }
+
+  .github-calendar {
+    padding: 12px;
+  }
+
+  .github-profile-btn .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Small Mobile (400px and below) */
+@media (max-width: 400px) {
+  .hero-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-img-wrapper {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero-img-placeholder i {
+    font-size: 2.5rem;
+  }
+
+  .github-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .techstack-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  .about-info-item {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .about-img-wrapper {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+/* Landscape Mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: 120px 0 60px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .hero-img-wrapper {
+    width: 180px;
+    height: 180px;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+}
